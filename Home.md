@@ -1,4 +1,6 @@
 # Machine Learning Frameworks Resource
+
+## Pure Neural Computing Networks (https://github.com/wagenaartje/neataptic)
 ## ReInforcement Learning 
 Javascript ReInforcement Learning Platform (http://cs.stanford.edu/people/karpathy/reinforcejs/)
 Books about RL (http://ufal.mff.cuni.cz/~straka/courses/npfl114/2016/sutton-bookdraft2016sep.pdf)
