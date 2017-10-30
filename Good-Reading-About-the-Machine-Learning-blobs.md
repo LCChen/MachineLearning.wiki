@@ -1,1 +1,1 @@
-# http://karpathy.github.io/neuralnets/
+# [Hacker's Guid to NN](http://karpathy.github.io/neuralnets/)
