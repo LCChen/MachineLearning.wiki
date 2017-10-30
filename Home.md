@@ -1,6 +1,8 @@
 # Machine Learning Frameworks Resource
 ## MXNet For optimization
 https://mxnet.incubator.apache.org
+## Javascript Neural Network
+https://cs.stanford.edu/people/karpathy/convnetjs/
 
 
 ## Data Resource
