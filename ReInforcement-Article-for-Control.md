@@ -5,3 +5,5 @@
 ## Generative Temporal Models with Memory (https://arxiv.org/abs/1702.04649)
 
 ## Playing Atari with Deep Reinforcement Learning (https://arxiv.org/pdf/1312.5602v1.pdf)
+
+## angelaschoe (https://www.youtube.com/user/angelaschoe)
