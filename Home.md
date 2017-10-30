@@ -11,5 +11,7 @@ Books about RL (http://ufal.mff.cuni.cz/~straka/courses/npfl114/2016/sutton-book
 # Tools Links
 [Visualization Tools Resource](https://github.com/LCChen/MachineLearning/wiki/Machine-Learning-Network-Visualization-Tools-Resource)
 
+https://www.quora.com/What-tools-are-good-for-drawing-neural-network-architecture-diagrams
+
 # Others
 ## https://github.com/googlecreativelab
