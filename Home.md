@@ -1,4 +1,7 @@
 # Machine Learning Frameworks Resource
+## MXNet For optimization
+https://mxnet.incubator.apache.org
+
 
 ## Data Resource
 ### [Quick Draw](https://github.com/googlecreativelab/quickdraw-dataset)
