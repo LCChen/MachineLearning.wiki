@@ -2,6 +2,7 @@
 
 ## Data Resource
 ### [Quick Draw](https://github.com/googlecreativelab/quickdraw-dataset)
+### [Stock Price] (https://github.com/wagenaartje/stocks.js)
 
 ## Pure Neural Computing Networks (https://github.com/wagenaartje/neataptic)
 ## ReInforcement Learning 
