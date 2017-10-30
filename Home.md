@@ -1,5 +1,8 @@
 # Machine Learning Frameworks Resource
 
+## Data Resource
+### [Quick Draw](https://github.com/googlecreativelab/quickdraw-dataset)
+
 ## Pure Neural Computing Networks (https://github.com/wagenaartje/neataptic)
 ## ReInforcement Learning 
 Javascript ReInforcement Learning Platform (http://cs.stanford.edu/people/karpathy/reinforcejs/)
