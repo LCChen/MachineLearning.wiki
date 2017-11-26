@@ -13,3 +13,5 @@ bazel-bin/tensorflow/tools/graph_transforms/transform_graph \
  —-transforms=’add_default_attributes strip_unused_nodes(type=float, shape=”1,299,299,3") remove_nodes(op=Identity, op=CheckNumerics) fold_constants(ignore_errors=true) fold_batch_norms fold_old_batch_norms quantize_weights strip_unused_nodes sort_by_execution_order’
 
 ## [From The TensorFlow Link for the quantization](https://www.tensorflow.org/performance/quantization)
+
+## [Tensor Blog Linkes for the Quantization](https://petewarden.com/2017/06/22/what-ive-learned-about-neural-network-quantization/)
