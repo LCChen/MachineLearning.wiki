@@ -21,3 +21,5 @@ https://www.quora.com/What-tools-are-good-for-drawing-neural-network-architectur
 
 # Others
 ## https://github.com/googlecreativelab
+
+## [BaiDu DNN benchmark tools] (https://github.com/baidu-research/DeepBench) 
