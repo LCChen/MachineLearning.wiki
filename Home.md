@@ -27,3 +27,5 @@ https://www.quora.com/What-tools-are-good-for-drawing-neural-network-architectur
 ## [Binary Neuron Network and the paper](https://arxiv.org/pdf/1705.09864.pdf)
 
 ##[Distributed (Deep) Machine Learning Community](https://github.com/dmlc)
+
+##[One Year of Computer Vision](http://www.themtank.org/a-year-in-computer-vision?from=timeline&isappinstalled=0)
