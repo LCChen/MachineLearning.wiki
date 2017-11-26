@@ -3,3 +3,5 @@
 
 # A Network Architecture JavaScript tools.
 http://ethereon.github.io/netscope/quickstart.html
+
+# [TensorBoard for MxNet](https://github.com/dmlc/tensorboard/blob/master/docs/tutorial/understanding-vanish-gradient.ipynb)
