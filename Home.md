@@ -10,6 +10,7 @@ Part of their abstract “Shallow supervised 1-hidden layer neural networks have
 
 https://www.reddit.com/r/MachineLearning/comments/9jtrih/r_large_scale_gan_training_for_high_fidelity/ (reddit discussion also here)
 
+http://www.fast.ai/ ([Start from Random forest in this course])
 ## GAN Links
 https://poloclub.github.io/ganlab/ (Visualization)
 https://zhuanlan.zhihu.com/p/24767059
